@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🐾 Paws & Hearts - Pet Rescue Fundraiser 🐾</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Decorative elements -->
+    <div class="sparkle sparkle-1">🐾</div>
+    <div class="sparkle sparkle-2">❤️</div>
+    <div class="sparkle sparkle-3">🌟</div>
+    <div class="sparkle sparkle-4">🐕</div>
+
+    <!-- Header Banner -->
+    <header class="main-header">
+        <div class="header-banner">
+            <h1 class="site-title">🐾 Paws & Hearts Pet Rescue 🐾</h1>
+            <p class="site-subtitle">♡ Saving Lives, One Paw at a Time ♡</p>
+        </div>
+        <div class="visitor-counter">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='30'%3E%3Crect width='150' height='30' fill='%23ff69b4'/%3E%3Ctext x='50%25' y='50%25' font-family='Arial' font-size='14' fill='white' text-anchor='middle' dominant-baseline='middle'%3EPets Helped: 247! 🐾%3C/text%3E%3C/svg%3E" alt="Pets Helped Counter">
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul class="nav-list">
+                <li><a href="#" data-page="home">🏠 Home</a></li>
+                <li><a href="#" data-page="pets">🐕 Our Pets</a></li>
+                <li><a href="#" data-page="donate">💝 Donate</a></li>
+                <li><a href="#" data-page="success">⭐ Success Stories</a></li>
+                <li><a href="#" data-page="volunteer">✋ Volunteer</a></li>
+                <li><a href="#" data-page="contact">📧 Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <div class="container">
+        <aside class="sidebar sidebar-left">
+            <div class="widget">
+                <h3 class="widget-title">💰 Fundraising Goal 💰</h3>
+                <div class="fundraiser-widget">
+                    <div class="goal-amount">
+                        <div class="raised">rs.<span id="raised-amount">12,450</span></div>
+                        <div class="goal-text">raised of rs.25,000 goal</div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" id="progress-fill"></div>
+                    </div>
+                    <div class="donors-count">
+                        <span id="donor-count">156</span> donors ❤️
+                    </div>
+                    <button class="btn-donate" onclick="navigateTo('donate')">Donate Now! 💝</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">🐾 Quick Stats 🐾</h3>
+                <div class="stats-widget">
+                    <div class="stat-item">
+                        <span class="stat-number">247</span>
+                        <span class="stat-label">Pets Rescued</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">189</span>
+                        <span class="stat-label">Adopted</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">58</span>
+                        <span class="stat-label">Available</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">🌟 Featured Pet 🌟</h3>
+                <div class="featured-pet">
+                    <div class="pet-icon">🐕</div>
+                    <div class="pet-name">Buddy</div>
+                    <div class="pet-info">Golden Retriever, 3 years old</div>
+                    <button class="btn-small" onclick="navigateTo('pets')">Meet Buddy!</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">📅 Events 📅</h3>
+                <div class="events-list">
+                    <div class="event-item">
+                        <strong>Jan 15:</strong> Adoption Fair
+                    </div>
+                    <div class="event-item">
+                        <strong>Jan 22:</strong> Charity Walk
+                    </div>
+                    <div class="event-item">
+                        <strong>Feb 5:</strong> Bake Sale
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content" id="main-content">
+            <!-- Home Page -->
+            <section id="home-page" class="page active">
+                <div class="welcome-banner">
+                    <h2>🐾 Welcome to Paws & Hearts! 🐾</h2>
+                    <p>We're a volunteer-run organization dedicated to rescuing, rehabilitating, and rehoming abandoned pets. Every donation helps us save more lives!</p>
+                </div>
+
+                <div class="urgent-banner">
+                    <h3>🚨 URGENT: Winter Shelter Fund Needed! 🚨</h3>
+                    <p>With temperatures dropping, we need to raise RS.25,000 to provide warm shelter, food, and medical care for 58 pets this winter. Your donation can save lives!</p>
+                    <button class="btn-large" onclick="navigateTo('donate')">Help Now! ❤️</button>
+                </div>
+
+                <div class="featured-section">
+                    <h3>💖 How Your Donation Helps 💖</h3>
+                    <div class="featured-grid">
+                        <div class="impact-item">
+                            <div class="impact-icon">🍖</div>
+                            <h4>Rs. 500 = One Week of Food</h4>
+                            <p>Provides nutritious meals for one pet for an entire week</p>
+                        </div>
+                        <div class="impact-item">
+                            <div class="impact-icon">💉</div>
+                            <h4>Rs. 750 = Vaccinations</h4>
+                            <p>Covers essential vaccines and health checkup</p>
+                        </div>
+                        <div class="impact-item">
+                            <div class="impact-icon">🏥</div>
+                            <h4>Rs. 1000 = Emergency Care</h4>
+                            <p>Provides urgent medical treatment and surgery</p>
+                        </div>
+                        <div class="impact-item">
+                            <div class="impact-icon">🏠</div>
+                            <p>Covers complete rescue, care, and adoption process</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="update-log">
+                    <h3>📋 Recent Updates</h3>
+                    <ul>
+                        <li><strong>Dec 28:</strong> 🎉 Max found his forever home! Congratulations!</li>
+                        <li><strong>Dec 25:</strong> ❤️ Christmas miracle - 5 puppies rescued from the cold!</li>
+                        <li><strong>Dec 20:</strong> 🏥 Luna successfully completed her surgery - thank you donors!</li>
+                        <li><strong>Dec 15:</strong> 📸 New photo gallery added with all our adorable pets!</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Pets Page -->
+            <section id="pets-page" class="page">
+                <h2>🐕 Meet Our Adorable Pets! 🐱</h2>
+                <p class="page-intro">These precious angels are looking for their forever homes. All pets are vaccinated, spayed/neutered, and ready for adoption!</p>
+                <div id="pets-grid"></div>
+            </section>
+
+            <!-- Donate Page -->
+            <section id="donate-page" class="page">
+                <h2>💝 Make a Difference Today!</h2>
+                <p class="page-intro">Every dollar counts! Choose a donation amount or enter your own. 100% goes directly to pet care!</p>
+                
+                <div class="donation-form">
+                    <h3>Select Donation Amount:</h3>
+                    <div class="donation-amounts">
+                        <button class="amount-btn" onclick="selectAmount(25)">rs.25</button>
+                        <button class="amount-btn" onclick="selectAmount(50)">rs.50</button>
+                        <button class="amount-btn" onclick="selectAmount(75)">rs.75</button>
+                        <button class="amount-btn" onclick="selectAmount(100)">rs.100</button>
+                        <button class="amount-btn" onclick="selectAmount(200)">rs.200</button>
+                        <button class="amount-btn" onclick="selectAmount(500)">rs.500</button>
+                    </div>
+                    <div class="custom-amount">
+                        <label for="custom-amount">Or enter custom amount:</label>
+                        <input type="number" id="custom-amount" placeholder="Enter amount" class="form-input">
+                    </div>
+                    <div class="donor-info">
+                        <input type="text" id="donor-name" placeholder="Your Name" class="form-input">
+                        <input type="email" id="donor-email" placeholder="Your Email" class="form-input">
+                        <textarea id="donor-message" placeholder="Leave a message (optional)" class="form-textarea"></textarea>
+                    </div>
+                    <button class="btn-large" onclick="submitDonation()">Complete Donation 💖</button>
+                    <p class="disclaimer">*This is a demo site. No actual transactions will be processed.</p>
+                </div>
+
+                <div class="donation-impact">
+                    <h3>🌟 Recent Donors 🌟</h3>
+                    <div id="recent-donors"></div>
+                </div>
+            </section>
+
+            <!-- Success Stories Page -->
+            <section id="success-page" class="page">
+                <h2>⭐ Happy Tails - Success Stories! ⭐</h2>
+                <p class="page-intro">Nothing makes us happier than seeing our rescued pets in their loving forever homes!</p>
+                <div id="success-stories"></div>
+            </section>
+
+            <!-- Volunteer Page -->
+            <section id="volunteer-page" class="page">
+                <h2>✋ Join Our Volunteer Team!</h2>
+                <p class="page-intro">We're always looking for passionate people to help! No experience needed - just a love for animals!</p>
+                
+                <div class="volunteer-opportunities">
+                    <div class="volunteer-card">
+                        <h3>🐕 Dog Walker</h3>
+                        <p>Help exercise our energetic pups! Commitment: 2-3 hours/week</p>
+                    </div>
+                    <div class="volunteer-card">
+                        <h3>🐱 Cat Cuddler</h3>
+                        <p>Socialize shy kitties with love and playtime! Commitment: 1-2 hours/week</p>
+                    </div>
+                    <div class="volunteer-card">
+                        <h3>🏠 Foster Parent</h3>
+                        <p>Provide temporary homes for pets awaiting adoption. Flexible schedule!</p>
+                    </div>
+                    <div class="volunteer-card">
+                        <h3>📸 Photographer</h3>
+                        <p>Capture adorable photos for adoption listings. As needed!</p>
+                    </div>
+                    <div class="volunteer-card">
+                        <h3>🚗 Transport Helper</h3>
+                        <p>Drive pets to vet appointments and events. Flexible schedule!</p>
+                    </div>
+                    <div class="volunteer-card">
+                        <h3>🎪 Event Assistant</h3>
+                        <p>Help organize adoption fairs and fundraising events. Monthly events!</p>
+                    </div>
+                </div>
+
+                <div class="volunteer-form-section">
+                    <h3>Sign Up to Volunteer!</h3>
+                    <div class="volunteer-form">
+                        <input type="text" placeholder="Your Name" class="form-input">
+                        <input type="email" placeholder="Your Email" class="form-input">
+                        <input type="tel" placeholder="Phone Number" class="form-input">
+                        <select class="form-input">
+                            <option>Select Volunteer Role</option>
+                            <option>Dog Walker</option>
+                            <option>Cat Cuddler</option>
+                            <option>Foster Parent</option>
+                            <option>Photographer</option>
+                            <option>Transport Helper</option>
+                            <option>Event Assistant</option>
+                        </select>
+                        <textarea placeholder="Tell us about yourself and why you want to volunteer!" class="form-textarea"></textarea>
+                        <button class="btn-large" onclick="submitVolunteer()">Submit Application! 🌟</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Page -->
+            <section id="contact-page" class="page">
+                <h2>📧 Get In Touch!</h2>
+                <p class="page-intro">Have questions? Want to help? We'd love to hear from you!</p>
+                
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>📍 Visit Us</h3>
+                        <p>123 Rescue Street<br>Petville, PV 12345<br>Open Daily: 10am - 6pm</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>📞 Call Us</h3>
+                        <p>Phone: (555) 123-4567<br>Emergency: (555) 911-PETS<br>Available 24/7</p>
+                    </div>
+                    <div class="contact-card">
+                        <h3>✉️ Email Us</h3>
+                        <p>info@pawsandhearts.org<br>adopt@pawsandhearts.org<br>volunteer@pawsandhearts.org</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-section">
+                    <h3>Send Us a Message!</h3>
+                    <div class="contact-form">
+                        <input type="text" placeholder="Your Name" class="form-input">
+                        <input type="email" placeholder="Your Email" class="form-input">
+                        <input type="text" placeholder="Subject" class="form-input">
+                        <textarea placeholder="Your Message" class="form-textarea"></textarea>
+                        <button class="btn-large" onclick="submitContact()">Send Message! 💌</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar sidebar-right">
+            <div class="widget">
+                <h3 class="widget-title">🎯 Quick Donate 🎯</h3>
+                <div class="quick-donate">
+                    <button class="quick-donate-btn" onclick="quickDonate(25)">$25 🍖</button>
+                    <button class="quick-donate-btn" onclick="quickDonate(50)">$50 💊</button>
+                    <button class="quick-donate-btn" onclick="quickDonate(100)">$100 🏥</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">🏆 Top Donors 🏆</h3>
+                <div class="top-donors" id="top-donors"></div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">📢 Share Us! 📢</h3>
+                <div class="social-share">
+                    <button class="share-btn">📘 Facebook</button>
+                    <button class="share-btn">🐦 Twitter</button>
+                    <button class="share-btn">📷 Instagram</button>
+                    <button class="share-btn">💼 LinkedIn</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">💌 Newsletter 💌</h3>
+                <div class="newsletter">
+                    <p>Get updates about our pets and events!</p>
+                    <input type="email" placeholder="Your email" class="form-input">
+                    <button class="btn-small" onclick="subscribeNewsletter()">Subscribe! ✨</button>
+                </div>
+            </div>
+
+            <div class="widget">
+                <h3 class="widget-title">🌈 Ways to Help 🌈</h3>
+                <div class="ways-to-help">
+                    <a href="#" onclick="navigateTo('donate')">💝 Make a Donation</a>
+                    <a href="#" onclick="navigateTo('volunteer')">✋ Volunteer Time</a>
+                    <a href="#" onclick="navigateTo('pets')">🏠 Adopt a Pet</a>
+                    <a href="#">📦 Donate Supplies</a>
+                    <a href="#">🎉 Host Fundraiser</a>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>© 2025 Paws & Hearts Pet Rescue | A 501(c)(3) Non-Profit Organization</p>
+            <p>Made with ♡ for our furry friends | Tax ID: 12-3456789</p>
+            <div class="footer-badges">
+                <span class="badge">🐾 100% Non-Profit</span>
+                <span class="badge">❤️ Volunteer Run</span>
+                <span class="badge">🌟 All Donations Tax-Deductible</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
